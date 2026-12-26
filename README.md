@@ -7,11 +7,13 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0940-fruit-into-baskets](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0940-fruit-into-baskets) |
 | [1477-product-of-the-last-k-numbers](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/1477-product-of-the-last-k-numbers) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/3702-maximum-subarray-with-equal-products) |
+| [4212-toggle-light-bulbs](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/4212-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0424-longest-repeating-character-replacement) |
 | [0940-fruit-into-baskets](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0940-fruit-into-baskets) |
+| [4212-toggle-light-bulbs](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/4212-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -114,4 +116,12 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Sorting
+|  |
+| ------- |
+| [4212-toggle-light-bulbs](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/4212-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [4212-toggle-light-bulbs](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/4212-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
