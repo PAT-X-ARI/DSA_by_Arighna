@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0110-balanced-binary-tree](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0113-path-sum-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0226-invert-binary-tree) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0110-balanced-binary-tree](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0113-path-sum-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0226-invert-binary-tree) |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0110-balanced-binary-tree](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0113-path-sum-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0226-invert-binary-tree) |
@@ -134,4 +137,12 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [2163-kth-distinct-string-in-an-array](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/2163-kth-distinct-string-in-an-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0124-binary-tree-maximum-path-sum) |
+## DP on Trees
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0124-binary-tree-maximum-path-sum) |
 <!---LeetCode Topics End-->
