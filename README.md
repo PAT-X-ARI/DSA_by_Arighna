@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [0940-fruit-into-baskets](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0940-fruit-into-baskets) |
 | [1477-product-of-the-last-k-numbers](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/1477-product-of-the-last-k-numbers) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/3702-maximum-subarray-with-equal-products) |
 | [4212-toggle-light-bulbs](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/4212-toggle-light-bulbs) |
 ## Hash Table
@@ -13,6 +14,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0424-longest-repeating-character-replacement) |
 | [0940-fruit-into-baskets](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0940-fruit-into-baskets) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/2163-kth-distinct-string-in-an-array) |
 | [4212-toggle-light-bulbs](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/4212-toggle-light-bulbs) |
 ## Sliding Window
 |  |
@@ -24,6 +26,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/0424-longest-repeating-character-replacement) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/2163-kth-distinct-string-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -127,4 +130,8 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [4212-toggle-light-bulbs](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/4212-toggle-light-bulbs) |
+## Counting
+|  |
+| ------- |
+| [2163-kth-distinct-string-in-an-array](https://github.com/PAT-X-ARI/DSA_by_Arighna/tree/master/2163-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
